@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and fill with your own values. terraform.tfvars is gitignored.
+tenancy_ocid       = "ocid1.tenancy.oc1..exampleplaceholder"
+region             = "ap-mumbai-1"
+compartment_ocid   = "ocid1.compartment.oc1..exampleplaceholder"
+target_subnet_id   = "ocid1.subnet.oc1.ap-mumbai-1.exampleplaceholder"
+target_resource_id = "ocid1.instance.oc1.ap-mumbai-1.exampleplaceholder"
+client_cidrs       = ["10.20.0.0/16"]
