@@ -1,0 +1,9 @@
+{
+  "_comment": "SIMULATED bastion policy document, hand-written to demo the auditor. Not an export from OCI.",
+  "client_cidrs": ["10.20.0.0/16"],
+  "max_session_ttl_seconds": 3600,
+  "allowed_session_types": ["MANAGED_SSH"],
+  "sessions": [
+    {"name": "ops-ssh", "session_type": "MANAGED_SSH", "port": 22, "ttl_seconds": 1800}
+  ]
+}
